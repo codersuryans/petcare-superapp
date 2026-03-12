@@ -1,23 +1,23 @@
-# Dependencies
+# Node modules
 node_modules/
-.expo/
 dist/
 build/
-.next/
-out/
-
-# Environment Variables
 .env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
 
-# IDEs and Editors
+# Firebase/Google Cloud Keys
+backend/config/serviceAccountKey.json
+*.json
+
+# We want to keep package.json and other configs, so maybe be more specific
+!package.json
+!package-lock.json
+!tsconfig.json
+!firebase.json
+
+# IDEs
 .vscode/
 .idea/
 *.swp
-*.swo
 
 # OS files
 .DS_Store
@@ -29,3 +29,7 @@ yarn-debug.log*
 yarn-error.log*
 logs/
 *.log
+
+# Temp files
+/tmp/
+.temp/
